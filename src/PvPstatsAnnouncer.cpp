@@ -19,6 +19,7 @@
 #include "Config.h"
 #include "Common.h"
 #include "Chat.h"
+#include "DatabaseEnv.h"
 #include "World.h"
 #include "StringFormat.h"
 
